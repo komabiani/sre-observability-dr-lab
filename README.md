@@ -9,8 +9,8 @@ Two-node Hyper-V lab on LAB-LAN (192.168.10.0/24) covering Nginx health probes, 
 - Incidents & fixes: [evidence/postmortem-notes.md](evidence/postmortem-notes.md)
 
 ## Evidence
-- Targets UP: ![Prometheus Targets UP](evidence/targets-up.jpeg)
-- Grafana Panel: ![Grafana PromQL Panel](evidence/grafana-panel.jpeg)
+- Targets UP: ![Prometheus Targets UP](evidence/Targets-Up.jpeg)
+- Grafana Panel: ![Grafana PromQL Panel](evidence/Grafana-panel.jpeg)
 
 ## Quickstart
 1. Create Docker network `sre-net` on `debian-linuxz`.
