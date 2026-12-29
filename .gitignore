@@ -1,0 +1,9 @@
+*.tar.gz
+*.sha256
+*.env
+*.pem
+*.key
+sre-restore-test/
+.DS_Store
+Thumbs.db
+*.swp
